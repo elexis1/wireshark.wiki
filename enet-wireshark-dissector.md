@@ -1,5 +1,3 @@
-enet wireshark dissector:
-
 enet is an UDP peer-to-peer protocol supporting reliable and ordered transmission without the latency disadvantages of TCP. Several games use it, like 0 A.D., SuperTuxKart or Sauerbraten.
 
 Official site: http://enet.bespin.org/
